@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+reports/tracking/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# lab loop
+.lab-build/
+reports/loop/runs/

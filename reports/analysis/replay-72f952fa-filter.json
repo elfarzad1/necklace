@@ -1,0 +1,21 @@
+{
+  "kind": "offline-filter-replay",
+  "sourceReport": "reports/tracking/72f952fa-893a-4a59-9bca-eebf592f7baf.json",
+  "cycle": 1,
+  "frames": 600,
+  "description": "Replays saved raw poses with the current smoother; does not rerun detection, rendering, or measure camera performance.",
+  "before": {
+    "stillJitterP95Percent": 1.996437724387725,
+    "centerErrorP95Percent": 15.0659963144817,
+    "rollErrorP95Deg": 3.953080140792327,
+    "scaleErrorP95Percent": 15.968115322098845,
+    "fastMotionLagMs": 65.16067415730332
+  },
+  "after": {
+    "stillJitterP95Percent": 1.9431669654834351,
+    "centerErrorP95Percent": 14.189596876633509,
+    "rollErrorP95Deg": 3.8752553957150133,
+    "scaleErrorP95Percent": 15.994075995923806,
+    "fastMotionLagMs": 65.16067415730332
+  }
+}

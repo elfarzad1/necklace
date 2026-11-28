@@ -1,0 +1,6 @@
+{
+  "name": "Zarin 2.5D Necklace Try-On Engine",
+  "description": "High-FPS 2.5D WebGL necklace virtual try-on engine with procedural normal mapping, neck-curve draping, and real-time light response from 2D jewelry photos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
